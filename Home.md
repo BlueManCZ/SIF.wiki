@@ -12,3 +12,5 @@ with [Dash to Dock](https://micheleg.github.io/dash-to-dock/),
 [Numix-Square](https://github.com/numixproject/numix-icon-theme-square),
 [Papirus](https://github.com/PapirusDevelopmentTeam/papirus-icon-theme)
 and [Suru++](https://github.com/gusbemacbe/suru-plus/) icon themes.
+
+![Banner](https://github.com/BlueManCZ/SIF/blob/master/images/sif.png)
