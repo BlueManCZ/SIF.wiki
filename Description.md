@@ -15,6 +15,6 @@ This wiki page explains **how the SIF script works**.
 
 Execution of this script is automatically appended to Steam game launch options.
 
-It is a simple helper script for games with the missing `WM_CLASS` window attribute. The script takes two arguments - the first is required and the second is optional. The first argument is a string containing the `WM_NAME` attribute of the game window - it works as a selector. The second argument is a new `WM_CLASS` string.
+It is a simple shell script for fixing games with the missing `WM_CLASS` window attribute. The script takes two arguments - the first is required and the second is optional. The first argument is a string containing the `WM_NAME` attribute of the game window - it works as a selector. The second argument is a new `WM_CLASS` string.
 
 The script finds a window with `WM_NAME` specified in the first argument and sets its `WM_CLASS` to the value from the second argument. If the second argument is not provided, the first argument is used instead - the window attributes `WM_CLASS` and `WM_NAME` will be equal.
